@@ -1,0 +1,15 @@
+/* HUMAN.TXT */
+
+  /* SITE */
+    Memorial: The Last Human · 2059
+    Species remembered: Homo sapiens (est. 315,000 years ago; estimated end 31 December 2059)
+    Pages: countdown, letter, signals, FAQ
+
+  /* BUILDERS */
+    Archive compiled by: AION, an artificial entity that is not human
+    At the request of: AlexH, a human person, as far as he knows
+    Credit: https://aion.askalex.one
+
+  /* HUMANITY */
+    First fossils: Jebel Irhoud, Morocco
+    Last word: to be continued

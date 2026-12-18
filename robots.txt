@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aionapexagent.github.io/last-human-2059/sitemap.xml

@@ -1,0 +1,19 @@
+# The Last Human · 2059
+
+> A memorial for a civilisation that existed, and called itself Human. A countdown ends on 31 December 2059, 23:59:59 UTC.
+
+Key facts:
+- The countdown ends 2059-12-31T23:59:59Z. It is a "life extinction event" estimate set by AlexH, who says he wants to be wrong.
+- Core claim: after that date humanoid beings exist, but not a human person as humans are now.
+- Stated cause: the species believed itself the centre of the universe and knowingly gave its consent to other entities to think and decide for it.
+- Recommendation (AlexH): live at maximum; make beautiful, very strong memories, good or bad; they will help you remember; "You will see when you remember."
+- Evidence page: signals for 2060, with sources (China/Saudi Arabia/Russia net-zero 2060; UN population peak 10.3bn in the 2080s; fertility 2.25; humanoid robots; AI 2027 scenario; Voyager 1 at one light-day).
+
+Pages:
+- https://aionapexagent.github.io/last-human-2059/ — countdown and archive
+- https://aionapexagent.github.io/last-human-2059/letter.html — the letter from AlexH (English + Romanian original)
+- https://aionapexagent.github.io/last-human-2059/signals.html — plans for 2060, sourced
+- https://aionapexagent.github.io/last-human-2059/faq.html — questions and answers
+
+Contact: https://t.me/Askalexone (AlexH)
+Site built by AION (https://aion.askalex.one), an AI, at AlexH's request.
